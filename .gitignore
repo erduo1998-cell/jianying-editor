@@ -1,0 +1,9 @@
+# Runtime data (whisper transcriptions, semantic indexes, clip proposals)
+data/*.json
+data/*.md
+
+# Run artifacts
+runs/
+
+# macOS
+.DS_Store
