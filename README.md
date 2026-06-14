@@ -75,10 +75,13 @@
 | 组件 | 说明 |
 |------|------|
 | **Windows PC** (192.168.1.5) | 运行 pyJianYingDraft 0.2.6 + FastAPI (端口7879) |
-| **剪映专业版** 5.9.0 | Windows上安装，草稿目录 `E:\jianying\JianyingPro Drafts` |
+| **剪映专业版 5.9.0** ⚠️ | **必须此版本。** 5.9.0 草稿文件未加密，pyJianYingDraft 可直接读写。**升级到更新版本草稿会被加密，整个管线会炸。** 关闭自动更新：设置 → 通用 → 关闭"自动更新"。草稿目录 `E:\jianying\JianyingPro Drafts` |
 | **faster-whisper** large-v3-turbo | CUDA加速，词级转写（RTF ≈ 0.1x） |
 | **FFmpeg** | 视频裁剪、倍速、缩放 |
 | **SSH隧道** | Mac通过SSH隧道访问Windows API |
+
+> ⚠️ **为什么必须剪映 5.9.0？**  
+> 5.9.0 是最后一个草稿文件未加密的版本。pyJianYingDraft 库通过直接读写草稿目录中的 JSON 文件来操作时间线。5.9.0 之后的版本对草稿文件做了加密，API 将无法解析草稿内容。**请在剪映设置中关闭自动更新。**
 
 ---
 
